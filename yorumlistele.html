@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+	<meta charset="utf-8" />
+	<title>Admin Paneli</title>
+
+	<!-- Site favicon -->
+	<link rel="apple-touch-icon" sizes="180x180" href="vendors/images/apple-touch-icon.png" />
+	<link rel="icon" type="image/png" sizes="32x32" href="vendors/images/favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="vendors/images/favicon-16x16.png" />
+
+
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+		rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" type="text/css" href="src/styles/mystyle.css" />
+	<link rel="stylesheet" type="text/css" href="vendors/styles/core.css" />
+	<link rel="stylesheet" type="text/css" href="vendors/styles/icon-font.min.css" />
+	<link rel="stylesheet" type="text/css" href="src/plugins/datatables/css/dataTables.bootstrap4.min.css" />
+	<link rel="stylesheet" type="text/css" href="src/plugins/datatables/css/responsive.bootstrap4.min.css" />
+	<link rel="stylesheet" type="text/css" href="vendors/styles/style.css" />
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-GBZ3SGGX85"></script>
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2973766580778258"
+		crossorigin="anonymous"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() {
+			dataLayer.push(arguments);
+		}
+		gtag("js", new Date());
+
+		gtag("config", "G-GBZ3SGGX85");
+	</script>
+	<!-- Google Tag Manager -->
+	<script>
+		(function (w, d, s, l, i) {
+			w[l] = w[l] || [];
+			w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+			var f = d.getElementsByTagName(s)[0],
+				j = d.createElement(s),
+				dl = l != "dataLayer" ? "&l=" + l : "";
+			j.async = true;
+			j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+			f.parentNode.insertBefore(j, f);
+		})(window, document, "script", "dataLayer", "GTM-NXZMQSS");
+	</script>
+	<!-- End Google Tag Manager -->
+</head>
+
+<body>
+
+
+	<div class="header">
+		<div class="header-left">
+			<div class="menu-icon bi bi-list"></div>
+		</div>
+	</div>
+
+	<div class="right-sidebar">
+		<div class="sidebar-title">
+			<h3 class="weight-600 font-16 text-blue">
+				Layout Settings
+				<span class="btn-block font-weight-400 font-12">User Interface Settings</span>
+			</h3>
+			<div class="close-sidebar" data-toggle="right-sidebar-close">
+				<i class="icon-copy ion-close-round"></i>
+			</div>
+		</div>
+		<div class="right-sidebar-body customscroll">
+			<div class="right-sidebar-body-content">
+				<h4 class="weight-600 font-18 pb-10">Header Background</h4>
+				<div class="sidebar-btn-group pb-30 mb-10">
+					<a href="javascript:void(0);" class="btn btn-outline-primary header-white active">White</a>
+					<a href="javascript:void(0);" class="btn btn-outline-primary header-dark">Dark</a>
+				</div>
+
+				<h4 class="weight-600 font-18 pb-10">Sidebar Background</h4>
+				<div class="sidebar-btn-group pb-30 mb-10">
+					<a href="javascript:void(0);" class="btn btn-outline-primary sidebar-light">White</a>
+					<a href="javascript:void(0);" class="btn btn-outline-primary sidebar-dark active">Dark</a>
+				</div>
+
+				<h4 class="weight-600 font-18 pb-10">Menu Dropdown Icon</h4>
+				<div class="sidebar-radio-group pb-10 mb-10">
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebaricon-1" name="menu-dropdown-icon" class="custom-control-input"
+							value="icon-style-1" checked="" />
+						<label class="custom-control-label" for="sidebaricon-1"><i class="fa fa-angle-down"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebaricon-2" name="menu-dropdown-icon" class="custom-control-input"
+							value="icon-style-2" />
+						<label class="custom-control-label" for="sidebaricon-2"><i class="ion-plus-round"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebaricon-3" name="menu-dropdown-icon" class="custom-control-input"
+							value="icon-style-3" />
+						<label class="custom-control-label" for="sidebaricon-3"><i class="fa fa-angle-double-right"></i></label>
+					</div>
+				</div>
+
+				<h4 class="weight-600 font-18 pb-10">Menu List Icon</h4>
+				<div class="sidebar-radio-group pb-30 mb-10">
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-1" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-1" checked="" />
+						<label class="custom-control-label" for="sidebariconlist-1"><i class="ion-minus-round"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-2" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-2" />
+						<label class="custom-control-label" for="sidebariconlist-2"><i class="fa fa-circle-o"
+								aria-hidden="true"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-3" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-3" />
+						<label class="custom-control-label" for="sidebariconlist-3"><i class="dw dw-check"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-4" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-4" checked="" />
+						<label class="custom-control-label" for="sidebariconlist-4"><i class="icon-copy dw dw-next-2"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-5" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-5" />
+						<label class="custom-control-label" for="sidebariconlist-5"><i class="dw dw-fast-forward-1"></i></label>
+					</div>
+					<div class="custom-control custom-radio custom-control-inline">
+						<input type="radio" id="sidebariconlist-6" name="menu-list-icon" class="custom-control-input"
+							value="icon-list-style-6" />
+						<label class="custom-control-label" for="sidebariconlist-6"><i class="dw dw-next"></i></label>
+					</div>
+				</div>
+
+				<div class="reset-options pt-30 text-center">
+					<button class="btn btn-danger" id="reset-settings">
+						Reset Settings
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="left-side-bar">
+		<div class="brand-logo coronis-link">
+			<a href="index.html">
+        <img src="src/images/logo-coronis.png" class="coronis-logo">
+				<p class="coronis-name">Admin Paneli</p>
+      </a>
+			<div class="close-sidebar" data-toggle="left-sidebar-close">
+				<i class="ion-close-round"></i>
+			</div>
+		</div>
+		<div class="menu-block customscroll">
+			<div class="sidebar-menu">
+				<ul id="accordion-menu">
+					<li class="dropdown">
+						<a href="javascript:;" class="dropdown-toggle">
+							<span class="micon bi bi-house"></span><span class="mtext">Menü</span>
+						</a>
+						<ul class="submenu">
+							<li><a href="index.html">Anasayfa</a></li>
+              <li><a href="urunekle.html">Ürün Ekle</a></li>
+              <li><a href="urunlistele.html">Ürün Listesi</a></li>
+              <li><a href="yorumlistele.html">Yorum Listesi</a></li>
+              <li><a href="admingiris.html">Admin Girişi</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="mobile-menu-overlay"></div>
+
+	<div class="main-container">
+		<div class="xs-pd-20-10 pd-ltr-20">
+			<div class="title pb-20">
+				<h2 class="h3 mb-0">Yorum Listesi</h2>
+			</div>
+
+			
+
+			<div class="card-box pb-10">
+				<div class="h5 pd-20 mb-0">Ürün Listesi</div>
+				<div class="table-responsive">
+					<table class="table">
+						<thead>
+							<tr>
+								<th class="table-plus" style="min-width: 60px;">Yorum Id</th>
+								<th style="min-width: 80px;">Ad</th>
+								<th class="d-none d-md-table-cell">Soyad</th>
+								<th class="d-none d-md-table-cell">Mail</th>
+								<th class="d-none d-md-table-cell">Mesaj</th>
+								<th class="d-none d-md-table-cell">Puan</th>
+								<th style="min-width: 90px;">Yorum Durumu</th>
+								<th class="d-none d-md-table-cell">İsim Durumu</th>
+								<th style="min-width: 70px;">İşlemler</th>
+							</tr>
+						</thead>
+
+					
+
+					<template id="yorumTemplate">
+						<tr style="font-size: 0.85rem;"> 
+							<td class="table-plus"><span class="yorumId"></span></td>
+							<td><span class="yorumAd"></span></td>
+							<td class="d-none d-md-table-cell"><span class="yorumSoyad"></span></td>
+							<td class="d-none d-md-table-cell"><span class="yorumMail"></span></td>
+							<td class="d-none d-md-table-cell"><span class="yorumMesaj"></span></td>
+							<td class="d-none d-md-table-cell"><span class="yorumPuan"></span></td>
+							<td><span class="yorumDurum"></span></td>
+							<td class="d-none d-md-table-cell"><span class="yorumGoster"></span></td>
+							<td>
+								<div class="table-actions">
+									<button data-toggle="modal" data-target="#bd-example-modal-lg"
+										data-color="#265ed7" data-id="" class="btn-edit bg-transparent border-0 mx-2">
+										<i class="icon-copy dw dw-edit2"></i>
+									</button>
+									<button data-color="#e95959" data-id="" class="btn-delete bg-transparent border-0">
+										<i class="icon-copy dw dw-delete-3"></i>
+									</button>
+								</div>
+							</td>
+						</tr>
+					</template>
+
+
+
+
+					<tbody id="yorumListesi">
+						
+					</tbody>
+				</table>
+			</div>
+
+
+
+
+					<div class="modal fade bs-example-modal-lg" id="bd-example-modal-lg" tabindex="-1" role="dialog"
+						aria-labelledby="myLargeModalLabel" aria-hidden="true">
+						<div class="modal-dialog modal-lg modal-dialog-centered">
+							<div class="modal-content">
+
+								<form id="guncelleYorum" data-id=""> <!-- data-id dinamik olarak set edilecek -->
+
+                  <div class="modal-header">
+                    <h4 class="modal-title">Yorum Durumu</h4>
+                    <button type="button" class="close" data-dismiss="modal">×</button>
+                  </div>
+
+                  <div class="modal-body">
+                    <div class="form-group row">
+                      <label class="col-sm-12 col-md-2 col-form-label">Yayın Durumu</label>
+                      <div class="col-sm-12 col-md-10">
+                        <div class="form-check mr-3">
+                          <input class="form-check-input" type="radio" name="is_approved" value="false" checked>
+                          <label class="form-check-label">Yayında Değil</label>
+                        </div>
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio" name="is_approved" value="true">
+                          <label class="form-check-label">Yayına Al</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="modal-footer">
+                    <button type="submit" class="btn btn-success">Güncelle</button>
+                    <button type="button" class="btn btn-danger" data-dismiss="modal">Çıkış</button>
+                  </div>
+                </form>
+							</div>
+  				</div>
+				</div>
+			</div>
+		</div>
+
+		
+
+
+	</div>
+
+
+
+	
+
+			
+	
+
+
+	<!-- js -->
+	<script src="src/js/app.js"></script>
+	<script src="vendors/scripts/core.js"></script>
+	<script src="vendors/scripts/script.min.js"></script>
+	<script src="vendors/scripts/process.js"></script>
+	<script src="vendors/scripts/layout-settings.js"></script>
+	<script src="src/plugins/apexcharts/apexcharts.min.js"></script>
+	<script src="src/plugins/datatables/js/jquery.dataTables.min.js"></script>
+	<script src="src/plugins/datatables/js/dataTables.bootstrap4.min.js"></script>
+	<script src="src/plugins/datatables/js/dataTables.responsive.min.js"></script>
+	<script src="src/plugins/datatables/js/responsive.bootstrap4.min.js"></script>
+	<script src="vendors/scripts/dashboard3.js"></script>
+
+	<!-- Google Tag Manager (noscript) -->
+	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NXZMQSS" height="0" width="0"
+			style="display: none; visibility: hidden"></iframe></noscript>
+	<!-- End Google Tag Manager (noscript) -->
+</body>
+
+</html>

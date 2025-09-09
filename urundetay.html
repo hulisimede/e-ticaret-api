@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="src/styles/mystyle.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <header>
+    <div class="header-offer d-flex  justify-content-center align-items-center text-white bg-dark py-3">
+      <p class="m-0 text-center">
+        Ürünlerimizde Geçerli %50 İndirimden Şimdi Faydalanabilirsiniz. Kupon Kodu: ------> mayislarbizimdir
+      </p>
+    </div>
+
+    <div class="header-top border-bottom py-2">
+      <div class="container">
+        <ul class="list-group d-flex flex-row justify-content-end list-unstyled gap-3 mb-0">
+          <li>
+            <a href="#" class="top-link">Satıcı Olunuz</a>
+          </li>
+          <li>
+            <a href="#" class="top-link">Çözüm Merkezi</a>
+          </li>
+          <li>
+            <a href="#" class="top-link">İletişim - Yardım</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="header-interface py-2 border-bottom py-3">
+      <div class="container">
+
+        <div class="d-flex align-items-center justify-content-center flex-wrap">
+
+          <div class="header-logo d-flex align-items-center gap-1 me-auto">
+            <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#hamburgerMenu"
+              aria-controls="hamburgerMenu">
+              <i class="bi bi-list fs-3"></i>
+            </button>
+            <div class="header-logo-img fw-bold fs-5">
+              <a href="index.html">
+                <img src="src/images/logo-coronis.png" class="header-coronis-logo">
+              </a>
+            </div>
+          </div>
+
+          <!-- OFFCANVAS -->
+          <div class="offcanvas offcanvas-start" tabindex="-1" id="hamburgerMenu" aria-labelledby="hamburgerMenuLabel">
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="hamburgerMenuLabel">Menü</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Kapat"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link" href="index.html">Anasayfa</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="sepetim.html">Sepetim</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="admingiris.html">Kullanıcı Girişi</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="header-search d-none d-lg-flex justify-content-center flex-grow-1 mx-4">
+            <input type="text" class="form-control custom-search" placeholder="Ürün ara...">
+          </div>
+
+          <div class="header-user d-flex align-items-center gap-3 flex-nowrap me-2">
+            <a href="admingiris.html" class="user-account text-dark text-decoration-none d-flex align-items-center gap-1">
+              <i class="bi bi-person fs-4"></i> <span class="d-none d-sm-inline">Hesabım</span>
+            </a>
+            <a href="#" class="user-fav text-dark text-decoration-none d-flex align-items-center gap-1">
+              <i class="bi bi-heart fs-4"></i> <span class="d-none d-sm-inline">Favorilerim</span>
+            </a>
+            <a href="sepetim.html" class="user-cart text-dark text-decoration-none d-flex align-items-center gap-1 position-relative">
+              <i class="bi bi-cart fs-4"></i>
+              <span class="d-none d-sm-inline">Sepetim</span>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger sepet-sayisi">
+                0
+              </span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+  </header>
+
+
+<div class="toast-container-custom position-fixed p-3" style="z-index: 1055;">
+  <div id="sepetToast" class="toast align-items-center text-white bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMesaj">
+        Ürün sepete eklendi!
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Kapat"></button>
+    </div>
+  </div>
+</div>
+
+
+  <main class="container mt-3 mb-3">
+
+    <div class="row">
+      <div class="col-12 d-flex flex-column flex-md-row">
+        <div class="w-100 w-md-50 mb-3 mb-md-0">
+          <img id="urunImg" class="img-fluid w-100" alt="Ürün Görseli">
+        </div>
+        <div class="ms-md-4 w-100">
+          <h2 id="urunBaslik"></h2>
+          <div class="mb-2 text-warning fs-5" id="yorumAlani">
+          </div>
+          <p id="urunKisaAciklama"></p>
+          <h5 class="py-2 fw-light fs-6 text-decoration-line-through" id="urunEskiFiyat"></h5>
+          <h6 class="py-2 fw-bold" id="urunFiyat"></h6>
+          <button class="btn btn-buy btn-sm btn-buy">Sepete Ekle</button>
+          <div class="hizmet-container my-4">
+            <div class="hizmet-mini">
+              <i class="bi bi-truck text-primary"></i>
+              <div class="fw-semibold">Ücretsiz Kargo</div>
+              <small>Tüm siparişlerde geçerli.</small>
+            </div>
+            <div class="hizmet-mini">
+              <i class="bi bi-clock text-success"></i>
+              <div class="fw-semibold">3 Günde Teslim</div>
+              <small>Hızlı ve güvenli teslimat.</small>
+            </div>
+            <div class="hizmet-mini">
+              <i class="bi bi-arrow-left-right text-danger"></i>
+              <div class="fw-semibold">Koşulsuz Değişim</div>
+              <small>14 gün içinde iade/değişim.</small>
+            </div>
+            <div class="hizmet-mini">
+              <i class="bi bi-patch-check text-warning"></i>
+              <div class="fw-semibold">Orijinal Ürün</div>
+              <small>%100 orijinal ürün garantisi.</small>
+            </div>
+          </div>
+
+
+
+
+        </div>
+      </div>
+    </div>
+
+
+
+  </main>
+
+  <div class="container my-2">
+    <ul class="nav nav-tabs" id="urunTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link nav-btn active" id="aciklama-tab" data-bs-toggle="tab" data-bs-target="#aciklama"
+          type="button" role="tab">Ürün Açıklaması</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link nav-btn" id="yorum-tab" data-bs-toggle="tab" data-bs-target="#yorum" type="button"
+          role="tab">Değerlendirmeler </button>
+      </li>
+
+    </ul>
+
+    <div class="tab-content border border-top-0 p-4" id="urunTabsContent">
+      <div class="tab-pane fade show active" id="aciklama" role="tabpanel">
+
+        
+
+        <p id="urunUzunAciklama"></p>
+
+        <p id="urunTeknik"></p>
+
+
+      </div>
+      <div class="tab-pane fade" id="yorum" role="tabpanel">
+
+        <template id="yorumSablon">
+          <div class="border rounded p-3 mb-3 yorum-karti">
+            <strong class="yorum-adi"></strong>
+            <p class="mb-1 yorum-metin"></p>
+            <div class="text-warning yorum-puan fs-5"></div>
+          </div>
+        </template>
+
+
+        <div id="yorumlarAlani" class="mb-4"></div>
+        <button type="button" class="btn yorum-btn" data-bs-toggle="modal" data-bs-target="#yorumModal">
+          Yorum Yap
+        </button>
+      </div>
+
+
+
+
+
+
+
+      <!-- Yorum Modalı -->
+      <div class="modal fade" id="yorumModal" tabindex="-1" aria-labelledby="yorumModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen-sm-down modal-dialog-centered">
+            <div class="modal-content">
+            <form id="yorumForm"> <!-- Form buraya eklendi -->
+              <div class="modal-header">
+                <h5 class="modal-title" id="yorumModalLabel">Yorum Yap</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+              </div>
+
+              <div class="modal-body">
+                <input type="text" id="ad" class="form-control my-2" placeholder="Adınız" required>
+                <input type="text" id="soyad" class="form-control my-2" placeholder="Soyadınız" required>
+                <input type="email" id="email" class="form-control my-2" placeholder="Email" required>
+                <textarea id="modalyorum" class="form-control mb-2" placeholder="Yorumunuz" required></textarea>
+                <select id="puan" class="form-select mb-2" required>
+                  <option selected disabled>Puan Seçiniz</option>
+                  <option value="1">1 Puan</option>
+                  <option value="2">2 Puan</option>
+                  <option value="3">3 Puan</option>
+                  <option value="4">4 Puan</option>
+                  <option value="5">5 Puan</option>
+                </select>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="gosterilsinMi" checked>
+                  <label class="form-check-label" for="gosterilsinMi">
+                    Adım görünsün
+                  </label>
+                </div>
+              </div>
+
+              <div class="modal-footer">
+                <button type="submit" class="btn btn-success">Kaydet</button>
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Çıkış</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"></script>
+  <script src="src/js/app.js"></script>
+
+
+
+</body>
+
+
+</html>
